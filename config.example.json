@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "providers": {
+    "qwen_deepseek": {
+      "qwen_api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "qwen_api_key": "",
+      "qwen_vl_model": "qwen3-vl-flash",
+      "qwen_text_model": "qwen3.7-flash",
+      "oss_endpoint": "",
+      "oss_bucket": "",
+      "oss_access_key_id": "",
+      "oss_access_key_secret": "",
+      "oss_url_expires": 3600
+    },
+    "local": {
+      "local_model": ""
+    }
+  },
+  "defaults": {
+    "provider": "qwen_deepseek",
+    "temperature": 0.7,
+    "max_tokens": 4096
+  }
+}

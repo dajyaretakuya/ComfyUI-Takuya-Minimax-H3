@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-takuya-h3"
+description = "Takuya H3 — single-node ComfyUI custom node for MiniMax H3 video prompt generation. Merges VL analysis and LLM prompt writing into one pass."
+version = "2.0.0"
+license = {file = "LICENSE"}
+
+dependencies = ["requests>=2.28.0"]
+
+[project.urls]
+Repository = "https://github.com/takuya/h3-promptor"
+
+[tool.comfy]
+PublisherId = "takuya"
+DisplayName = "Takuya H3"
+Icon = ""
